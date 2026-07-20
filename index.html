@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Calculator | Mehak shehzadi</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awsome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <main class="container">
+      <section class="calculator">
+        <div class="calculator-header">
+          <h1>Calculator</h1>
+          <p class="subtitle">Responsive Calculator</p>
+
+          <button id="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+
+        <div class="display-box">
+          <p id="previous-calculation"></p>
+          <input type="text" id="display" placeholder="0" readonly />
+        </div>
+
+        <div class="buttons">
+          <button class="operator" onclick="clearDisplay()">AC</button>
+          <button class="operator" onclick="deleteLast()">
+            <i class="fa-solid fa-delete-left"></i>
+          </button>
+
+          <button class="operator" onclick="appendValue('%')">%</button>
+          <button class="operator" onclick="appendValue('/')">÷</button>
+
+          <button onclick="appendValue('7')">7</button>
+          <button onclick="appendValue('8')">8</button>
+          <button onclick="appendValue('9')">9</button>
+          <button class="operator" onclick="appendValue('*')">&times;</button>
+
+          <button onclick="appendValue('4')">4</button>
+          <button onclick="appendValue('5')">5</button>
+          <button onclick="appendValue('6')">6</button>
+          <button class="operator" onclick="appendValue('-')">━</button>
+
+          <button onclick="appendValue('1')">1</button>
+          <button onclick="appendValue('2')">2</button>
+          <button onclick="appendValue('3')">3</button>
+          <button class="operator" onclick="appendValue('+')">+</button>
+
+          <button class="zero" onclick="appendValue('0')">0</button>
+          <button onclick="appendValue('.')">.</button>
+          <button class="equal" onclick="calculateResult()">=</button>
+        </div>
+
+        <div class="history">
+          <div class="history-title">
+            <h2>
+            <i class="fa-solid fa-clock-rotate-left"></i>
+            History
+          </h2>
+            <button class="clear-history" onclick="clearHistory()">
+              Clear
+            </button>
+          </div>
+
+          <ul id="history-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
